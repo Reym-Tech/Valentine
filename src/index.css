@@ -1,0 +1,69 @@
+/**
+ * GLOBAL STYLES
+ * 
+ * CSS that applies to the entire application.
+ * Tailwind CSS provides most styling, but we add some global customizations here.
+ */
+
+/**
+ * Import Tailwind CSS
+ * 
+ * @tailwind directives are replaced by Tailwind during build
+ * - base: Default styles for HTML elements (like reset)
+ * - components: Reusable component classes
+ * - utilities: All utility classes (like pt-4, flex, etc.)
+ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * Custom global styles
+ */
+
+/**
+ * Scrollbar hiding utility
+ * 
+ * Hides the scrollbar but keeps scrolling functionality
+ * Used on elements like the filter button container
+ */
+.scrollbar-hide {
+  /* Firefox */
+  scrollbar-width: none;
+  /* Safari and Chrome */
+  -ms-overflow-style: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/**
+ * Smooth scroll behavior
+ * 
+ * Makes scroll navigation smooth instead of instant
+ */
+html {
+  scroll-behavior: smooth;
+}
+
+/**
+ * Focus visible styles for accessibility
+ * 
+ * Shows focus ring only for keyboard navigation
+ * (not for mouse clicks)
+ */
+:focus-visible {
+  outline: 2px solid #ec4899;
+  outline-offset: 2px;
+}
+
+/**
+ * Selection color
+ * 
+ * Color shown when user selects/highlights text
+ */
+::selection {
+  background-color: #ec4899;
+  color: white;
+}
